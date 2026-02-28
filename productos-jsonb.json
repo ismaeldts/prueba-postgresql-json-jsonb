@@ -1,0 +1,52 @@
+[
+  {
+    "nombre": "Laptop Dell XPS 15",
+    "precio": 1299.99,
+    "atributos": "{\"marca\": \"Dell\", \"procesador\": \"Intel i7\", \"ram\": \"16GB\", \"almacenamiento\": \"512GB SSD\", \"pantalla\": \"15.6 pulgadas\", \"garantia\": \"2 años\"}"
+  },
+  {
+    "nombre": "iPhone 14 Pro",
+    "precio": 999.99,
+    "atributos": "{\"marca\": \"Apple\", \"almacenamiento\": \"256GB\", \"color\": \"Negro espacial\", \"camara\": \"48MP\", \"bateria\": \"3200mAh\", \"5G\": true}"
+  },
+  {
+    "nombre": "Samsung Galaxy S23",
+    "precio": 849.99,
+    "atributos": "{\"marca\": \"Samsung\", \"almacenamiento\": \"128GB\", \"color\": \"Phantom Black\", \"camara\": \"50MP\", \"bateria\": \"3900mAh\", \"pantalla\": \"6.1 pulgadas\"}"
+  },
+  {
+    "nombre": "Sony WH-1000XM5",
+    "precio": 399.99,
+    "atributos": "{\"marca\": \"Sony\", \"tipo\": \"Auriculares\", \"cancelacion_ruido\": true, \"bluetooth\": \"5.2\", \"bateria\": \"30 horas\", \"color\": \"Negro\"}"
+  },
+  {
+    "nombre": "iPad Air M2",
+    "precio": 599.99,
+    "atributos": "{\"marca\": \"Apple\", \"procesador\": \"M2\", \"almacenamiento\": \"128GB\", \"pantalla\": \"10.9 pulgadas\", \"color\": \"Azul\", \"wifi\": true}"
+  },
+  {
+    "nombre": "LG OLED TV 55\"",
+    "precio": 1499.99,
+    "atributos": "{\"marca\": \"LG\", \"tipo\": \"Televisor\", \"tamaño\": \"55 pulgadas\", \"resolucion\": \"4K\", \"hdr\": true, \"smart_tv\": true, \"hdmi\": 4}"
+  },
+  {
+    "nombre": "Canon EOS R6",
+    "precio": 2499.99,
+    "atributos": "{\"marca\": \"Canon\", \"tipo\": \"Cámara\", \"megapixeles\": \"20MP\", \"video\": \"4K 60fps\", \"estabilizacion\": true, \"pantalla\": \"3.2 pulgadas táctil\"}"
+  },
+  {
+    "nombre": "Nintendo Switch OLED",
+    "precio": 349.99,
+    "atributos": "{\"marca\": \"Nintendo\", \"tipo\": \"Consola\", \"almacenamiento\": \"64GB\", \"pantalla\": \"7 pulgadas OLED\", \"color\": \"Blanco\", \"controles\": \"Joy-Con\"}"
+  },
+  {
+    "nombre": "Logitech MX Master 3S",
+    "precio": 99.99,
+    "atributos": "{\"marca\": \"Logitech\", \"tipo\": \"Mouse\", \"conexion\": \"Bluetooth/USB\", \"dpi\": \"8000\", \"bateria\": \"70 días\", \"color\": \"Grafito\"}"
+  },
+  {
+    "nombre": "Amazon Echo Dot 5",
+    "precio": 49.99,
+    "atributos": "{\"marca\": \"Amazon\", \"tipo\": \"Altavoz inteligente\", \"asistente\": \"Alexa\", \"wifi\": true, \"bluetooth\": true, \"color\": \"Azul\"}"
+  }
+]
